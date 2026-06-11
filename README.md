@@ -1,0 +1,1 @@
+# PhotoResize SK - Privacy Policy
